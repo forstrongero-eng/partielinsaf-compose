@@ -26,8 +26,8 @@ services:
       WORDPRESS_DB_NAME: partielinsaf
       WORDPRESS_DB_USER: wpuser
       WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
-      WP_HOME: https://localhost.idara24.com
-      WP_SITEURL: https://localhost.idara24.com
+      WP_HOME: https://partielinsaf.mr.localhost.idara24.com
+      WP_SITEURL: https://partielinsaf.mr.localhost.idara24.com
     ports:
       - "127.0.0.1:8100:80"
     volumes:
@@ -37,4 +37,5 @@ services:
 
 volumes:
   partielinsaf_db:
+
 
